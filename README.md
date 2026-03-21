@@ -4,9 +4,10 @@
 
 # Hey there! I'm **Vatsal Paneri** 👋
 
-### 🚀 Creating premium, weightless software experiences.
+### 🖋️ About Me
+I'm a **Full-Stack Developer & AI Workflow Engineer** passionate about building **premium, weightless experiences**. I specialize in **motion-driven UI** and **custom-tailored AI agent architectures**. Currently focusing on crafting state-of-the-art SaaS solutions and automated developer workflows.
 
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=BB86FC&center=true&vCenter=true&width=500&lines=Building+TimeForge+SaaS+%F0%9F%A4%96;Crafting+Motion-First+UI+%E2%9C%A8;Full-Stack+Architect+%F0%9F%9A%80;Product+Strategy+%26+Design+%F0%9F%94%A5" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=BB86FC&center=true&vCenter=true&width=500&lines=Building+TimeForge+SaaS+%F0%9F%A4%96;Designing+Custom+AI+Agents+%F0%9F%A4%96;Crafting+Motion-First+UI+%E2%9C%A8;Full-Stack+Architect+%F0%9F%9A%80;Product+Strategy+%26+Design+%F0%9F%94%A5" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vatsal-paneri/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PaneriVatsal)
@@ -15,14 +16,14 @@
 
 ---
 
-## 🧠 About Me
+## 🧠 At a Glance
 
 ```yaml
 name: Vatsal Paneri
 location: India 🇮🇳
-current_focus: Premium SaaS & Motion-Driven UI
+current_focus: AI Workflow Automation & Premium SaaS
 interests:
-  - Artificial Intelligence & Machine Learning
+  - Custom AI Agents (Claude Code / Local LLMs)
   - GSAP (GreenSock) Motion Design
   - Product Strategy & Scalability
   - Full-Stack (React, Node.js, Supabase)
@@ -30,9 +31,19 @@ motto: "Code with intent, design with soul."
 ```
 
 - 🔭 Currently building **[TimeForge ⏱️](https://github.com/PaneriVatsal/timeforge-saas)** — a weightless Project & Timesheet SaaS.
+- 🤖 Engineering **Custom AI Agents** to automate complex developer workflows.
 - 🌱 Exploring **Motion-First Design** and **Serverless Architectures**.
-- 💡 Passionate about building tools that solve **real-world problems** with a "wow" factor.
 - ⚡ Fun fact: I obsess over 60fps animations and perfect shadow diffusion.
+
+---
+
+## 🤖 Custom AI Agents & Workflows
+I design and optimize specialized AI agents (using **Claude Code** + **Local LLMs**) to automate complex tasks.
+
+- 🔍 **[Code Reviewer](https://github.com/PaneriVatsal/PaneriVatsal/blob/master/.claude/agents/code-reviewer.md)**: Expert reviewer for quality, security, and maintainability.
+- 🐞 **[Debugger Agent](https://github.com/PaneriVatsal/PaneriVatsal/blob/master/.claude/agents/debugger.md)**: Specialized in finding root causes and proposing fixes.
+- 📊 **[Data Scientist](https://github.com/PaneriVatsal/PaneriVatsal/blob/master/.claude/agents/data-scientist.md)**: Automated analysis and statistical insights from project data.
+- 🗄️ **[DB Reader](https://github.com/PaneriVatsal/PaneriVatsal/blob/master/.claude/agents/db-reader.md)**: Fast schema exploration and query generation.
 
 ---
 
