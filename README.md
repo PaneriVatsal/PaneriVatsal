@@ -1,13 +1,15 @@
 <div align="center">
 
+![Premium Banner](https://raw.githubusercontent.com/PaneriVatsal/PaneriVatsal/master/banner.png)
+
 # Hey there! I'm **Vatsal Paneri** 👋
 
-### 🚀 AI Enthusiast · Product Manager · Builder
+### 🚀 Creating premium, weightless software experiences.
+
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=BB86FC&center=true&vCenter=true&width=500&lines=Building+TimeForge+SaaS+%F0%9F%A4%96;Crafting+Motion-First+UI+%E2%9C%A8;Full-Stack+Architect+%F0%9F%9A%80;Product+Strategy+%26+Design+%F0%9F%94%A5" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vatsal-paneri/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PaneriVatsal)
-
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=BB86FC&center=true&vCenter=true&width=500&lines=Building+AI-powered+products+%F0%9F%A4%96;Turning+ideas+into+shipped+software+%F0%9F%9A%80;Open+source+advocate+%E2%9C%A8;Learning+%26+building+every+day+%F0%9F%94%A5" alt="Typing SVG" />
 
 </div>
 
@@ -18,19 +20,19 @@
 ```yaml
 name: Vatsal Paneri
 location: India 🇮🇳
-current_focus: AI-powered tools & Product Management
+current_focus: Premium SaaS & Motion-Driven UI
 interests:
   - Artificial Intelligence & Machine Learning
-  - Workflow Automation
-  - Product Strategy & Roadmaps
-  - Full-Stack Web Development
-motto: "Build fast. Ship faster. Learn from everything."
+  - GSAP (GreenSock) Motion Design
+  - Product Strategy & Scalability
+  - Full-Stack (React, Node.js, Supabase)
+motto: "Code with intent, design with soul."
 ```
 
-- 🔭 I'm currently working on **AI-powered recruitment tools**
-- 🌱 I'm exploring **AI agents, workflow automation (n8n), and product strategy**
-- 💡 I love building tools that solve **real-world problems**
-- ⚡ Fun fact: I can break down a complex product into MVPs faster than I can decide what to eat for lunch 🍕
+- 🔭 Currently building **[TimeForge ⏱️](https://github.com/PaneriVatsal/timeforge-saas)** — a weightless Project & Timesheet SaaS.
+- 🌱 Exploring **Motion-First Design** and **Serverless Architectures**.
+- 💡 Passionate about building tools that solve **real-world problems** with a "wow" factor.
+- ⚡ Fun fact: I obsess over 60fps animations and perfect shadow diffusion.
 
 ---
 
@@ -38,25 +40,23 @@ motto: "Build fast. Ship faster. Learn from everything."
 
 <div align="center">
 
-#### Languages & Frameworks
+#### Core Technologies
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
-#### AI & Automation
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-#### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+#### Motion & Design
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+#### Backend & Platforms
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 </div>
 
@@ -68,28 +68,28 @@ motto: "Build fast. Ship faster. Learn from everything."
 <tr>
 <td width="50%">
 
-### 🤖 [AI Resume Analyzer](https://github.com/PaneriVatsal/resume-analyzer)
-> AI-powered recruitment tool that analyzes resumes against job descriptions and delivers ranked candidate insights.
+### ⏱️ [TimeForge SaaS](https://github.com/PaneriVatsal/timeforge-saas)
+> A premium Project & Timesheet SaaS built for the modern era.
 
-**Tech:** `Next.js` `TypeScript` `React 19` `n8n` `Google Gemini`
+**Tech:** `React` `GSAP` `Supabase` `Vite`
 
-🔹 Multi-resume batch upload & parallel analysis<br>
-🔹 AI-generated "Vibe Score" match percentages<br>
-🔹 Auto-categorization: Interview / Review / Reject<br>
-🔹 Dark glassmorphism UI with premium design
+🔹 Weightless design with glassmorphism 🎨<br>
+🔹 Smooth GSAP staggered entrances ✨<br>
+🔹 Mobile-first, single-handed ux 📱<br>
+🔹 Real-time timer & manual logging 🕒
 
 </td>
 <td width="50%">
 
-### 📋 [AI PM Portfolio](https://github.com/PaneriVatsal/PM_AI-PORTFOLIO)
-> A showcase of AI-enhanced product management work — from PRDs to go-to-market strategies.
+### 🤖 [AI Resume Analyzer](https://github.com/PaneriVatsal/resume-analyzer)
+> AI-powered recruitment tool for candidate ranking and insights.
 
-**Focus:** `Product Management` `AI Strategy` `PRDs` `GTM`
+**Tech:** `Next.js` `TS` `n8n` `Gemini AI`
 
-🔹 Product requirement documents<br>
-🔹 Market analysis & strategy<br>
-🔹 AI-first product thinking<br>
-🔹 Case studies & frameworks
+🔹 Multi-resume batch upload 📁<br>
+🔹 AI-generated "Vibe Score" 🔮<br>
+🔹 Auto-categorization & ranking 📊<br>
+🔹 Dark glassmorphism UI 🌙
 
 </td>
 </tr>
@@ -123,16 +123,6 @@ motto: "Build fast. Ship faster. Learn from everything."
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PaneriVatsal/PaneriVatsal/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/PaneriVatsal/PaneriVatsal/output/github-snake-dark.svg" />
 </picture>
-
-</div>
-
----
-
-## 💭 Random Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 
 </div>
 
